@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "527aa5c4_6645a445",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39104
+      },
+      "writtenOn": "2026-12-20T19:44:42Z",
+      "side": 1,
+      "message": "Hi, thanks for testing the change. Sorry for missing the attribution requirements, I added the trailer.",
+      "revId": "ffa1c1f2176fa7086226f548843de4314675184f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
