@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99e1646d_238025ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39104
+      },
+      "writtenOn": "2026-12-20T17:22:23Z",
+      "side": 1,
+      "message": "Hi, this is my first contribution to LineageOS (and using gerrit). My Mi A3 was not receiving touch input (tested with the latest lineageos 24 build). I suspect this was because it has an aftermarket TFT display, not the original AMOLED. I\u0027ve successfully tested this change on my Mi A3 device. Unfortunately, I don\u0027t have access to an original AMOLED display for regression testing. \n\nThanks for keeping this device alive!",
+      "revId": "64a0035c9f74cb21f92203da7d7239fb641f148e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
